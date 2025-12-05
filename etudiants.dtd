@@ -1,0 +1,18 @@
+<!ELEMENT etudiants (etudiant+)>
+
+<!ELEMENT etudiant (nom, prenom, filiere, niveau, ue)>
+<!ATTLIST etudiant code CDATA #REQUIRED>
+
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT prenom (#PCDATA)>
+<!ELEMENT filiere (#PCDATA)>
+<!ELEMENT niveau (#PCDATA)>
+
+<!ELEMENT ue (libelleUE, notes)>
+<!ELEMENT libelleUE (#PCDATA)>
+
+<!ELEMENT notes (DS1, DS2, TP, examen)>
+<!ELEMENT DS1 (#PCDATA)>
+<!ELEMENT DS2 (#PCDATA)>
+<!ELEMENT TP (#PCDATA)>
+<!ELEMENT examen (#PCDATA)>

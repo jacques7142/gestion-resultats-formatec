@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- <?xml-stylesheet type="text/css" href="etudiants.css"?> -->
+<?xml-stylesheet type="text/xsl" href="etudiants.xsl"?>
+<!DOCTYPE etudiants SYSTEM "etudiants.dtd">
+
+<etudiants>
+  <etudiant code="1">
+    <nom>AGNALA</nom>
+    <prenom>Jacques</prenom>
+    <filiere>Info</filiere>
+    <niveau>Lp3</niveau>
+
+  <ue>
+    <libelleUE>Programmation Web</libelleUE>
+    <notes>
+      <DS1>17</DS1>
+      <DS2>18</DS2>
+      <TP>20</TP>
+      <examen>16</examen>
+    </notes>
+  </ue>
+
+  </etudiant>
+  <etudiant code="2">
+    <nom>AGBOKA</nom>
+    <prenom>Farid</prenom>
+    <filiere>Info</filiere>
+    <niveau>Lp3</niveau>
+
+  <ue>
+    <libelleUE>Programmation Web</libelleUE>
+    <notes>
+      <DS1>10</DS1>
+      <DS2>9</DS2>
+      <TP>11</TP>
+      <examen>13</examen>
+    </notes>
+  </ue>
+
+  </etudiant>
+  <etudiant code="3">
+    <nom>AGNALA</nom>
+    <prenom>Jacques</prenom>
+    <filiere>Info</filiere>
+    <niveau>Lp3</niveau>
+
+  <ue>
+    <libelleUE>Programmation Web</libelleUE>
+    <notes>
+      <DS1>15</DS1>
+      <DS2>16</DS2>
+      <TP>17</TP>
+      <examen>18</examen>
+    </notes>
+  </ue>
+
+  </etudiant>
+</etudiants>
